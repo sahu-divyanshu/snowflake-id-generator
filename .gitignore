@@ -1,0 +1,6 @@
+# Binaries
+snowflake
+*.exe
+
+# OS metadata
+.DS_Store
